@@ -263,9 +263,10 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 
                 <!-- Card 1: スーパーゼネコン (img/bil.jpg) -->
+                <!-- 変更点3: grayscale group-hover:grayscale-0 を追加 -->
                 <div class="reveal-up group relative p-8 bg-codiq-card border border-white/10 overflow-hidden hover:border-codiq-lime transition-all duration-500 h-96 flex flex-col justify-end">
                     <div class="absolute inset-0 z-0">
-                        <img src="img/bil.jpg" alt="Building" class="w-full h-full object-cover grayscale opacity-40 transition-transform duration-700 group-hover:scale-110">
+                        <img src="img/bil.jpg" alt="Building" class="w-full h-full object-cover grayscale group-hover:grayscale-0 opacity-40 transition-all duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-codiq-card via-codiq-card/60 to-transparent"></div>
                     </div>
                     <div class="relative z-10">
@@ -280,7 +281,7 @@
                 <!-- Card 2: 大手鉄道会社 (img/tetsudou.jpg) -->
                 <div class="reveal-up delay-100 group relative p-8 bg-codiq-card border border-white/10 overflow-hidden hover:border-codiq-lime transition-all duration-500 h-96 flex flex-col justify-end">
                     <div class="absolute inset-0 z-0">
-                        <img src="img/tetsudou.jpg" alt="Train" class="w-full h-full object-cover grayscale opacity-40 transition-transform duration-700 group-hover:scale-110">
+                        <img src="img/tetsudou.jpg" alt="Train" class="w-full h-full object-cover grayscale group-hover:grayscale-0 opacity-40 transition-all duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-codiq-card via-codiq-card/60 to-transparent"></div>
                     </div>
                     <div class="relative z-10">
@@ -295,7 +296,7 @@
                 <!-- Card 3: 大手玩具会社 (img/kokkaku.png) -->
                 <div class="reveal-up delay-200 group relative p-8 bg-codiq-card border border-white/10 overflow-hidden hover:border-codiq-lime transition-all duration-500 h-96 flex flex-col justify-end">
                      <div class="absolute inset-0 z-0">
-                        <img src="img/kokkaku.png" alt="Skeleton" class="w-full h-full object-cover grayscale opacity-40 transition-transform duration-700 group-hover:scale-110">
+                        <img src="img/kokkaku.png" alt="Skeleton" class="w-full h-full object-cover grayscale group-hover:grayscale-0 opacity-40 transition-all duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-codiq-card via-codiq-card/60 to-transparent"></div>
                     </div>
                     <div class="relative z-10">
@@ -310,7 +311,7 @@
                 <!-- Card 4: 関西大手塾 (img/saiten.jpg) -->
                 <div class="reveal-up group relative p-8 bg-codiq-card border border-white/10 overflow-hidden hover:border-codiq-lime transition-all duration-500 h-96 flex flex-col justify-end">
                     <div class="absolute inset-0 z-0">
-                        <img src="img/saiten.jpg" alt="Auto Grading" class="w-full h-full object-cover grayscale opacity-40 transition-transform duration-700 group-hover:scale-110">
+                        <img src="img/saiten.jpg" alt="Auto Grading" class="w-full h-full object-cover grayscale group-hover:grayscale-0 opacity-40 transition-all duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-codiq-card via-codiq-card/60 to-transparent"></div>
                     </div>
                     <div class="relative z-10">
@@ -325,7 +326,7 @@
                 <!-- Card 5: ゲーム会社 (img/jinkaku.jpg) -->
                 <div class="reveal-up delay-100 group relative p-8 bg-codiq-card border border-white/10 overflow-hidden hover:border-codiq-lime transition-all duration-500 h-96 flex flex-col justify-end">
                     <div class="absolute inset-0 z-0">
-                        <img src="img/jinkaku.jpg" alt="AI Personality" class="w-full h-full object-cover grayscale opacity-40 transition-transform duration-700 group-hover:scale-110">
+                        <img src="img/jinkaku.jpg" alt="AI Personality" class="w-full h-full object-cover grayscale group-hover:grayscale-0 opacity-40 transition-all duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-codiq-card via-codiq-card/60 to-transparent"></div>
                     </div>
                     <div class="relative z-10">
@@ -340,7 +341,7 @@
                 <!-- Card 6: コンサル会社 (img/shakehands.jpg) -->
                 <div class="reveal-up delay-200 group relative p-8 bg-codiq-card border border-white/10 overflow-hidden hover:border-codiq-lime transition-all duration-500 h-96 flex flex-col justify-end">
                     <div class="absolute inset-0 z-0">
-                        <img src="img/shakehands.jpg" alt="Consulting" class="w-full h-full object-cover grayscale opacity-40 transition-transform duration-700 group-hover:scale-110">
+                        <img src="img/shakehands.jpg" alt="Consulting" class="w-full h-full object-cover grayscale group-hover:grayscale-0 opacity-40 transition-all duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-codiq-card via-codiq-card/60 to-transparent"></div>
                     </div>
                     <div class="relative z-10">
@@ -371,9 +372,9 @@
                         <span class="text-codiq-lime font-mono text-sm tracking-widest">CODIQ VISION / TECH DEMO</span>
                     </div>
                     
-                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
-                        AIなら<br>
-                        <span class="text-codiq-lime neon-text">CODIQ！</span>
+                    <!-- 変更点1: 改行削除して1行に -->
+                    <h2 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight whitespace-nowrap">
+                        AIなら<span class="text-codiq-lime neon-text">CODIQ！</span>
                     </h2>
                     <h3 class="font-en text-xl text-white/50 mb-8 tracking-widest">YOUR BEST AI PARTNER</h3>
                     
